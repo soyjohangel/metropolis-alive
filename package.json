@@ -1,0 +1,25 @@
+{
+  "name": "metropolis-alive",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "3D AAA SimCity-style urban simulator in Realistic Low-Poly with visible furnished interiors, Rapier3D physics, custom GLSL shaders, HDR post-processing, hybrid IK, autonomous 24h AI, market economy, and government.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.14.0",
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.174.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.1",
+    "vitest": "^3.0.8"
+  }
+}
